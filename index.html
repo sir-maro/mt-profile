@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Modern Contact Form</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<main class="container">
+
+    <section class="contact-info">
+
+        <span class="badge">
+            Contact
+        </span>
+
+        <h1>
+
+            Let's Build Something Amazing.
+
+        </h1>
+
+        <p>
+
+            We'd love to hear from you.
+            Send us your ideas and let's create something great together.
+
+        </p>
+
+        <div class="info-list">
+
+            <div class="info-item">
+
+                <span>📍</span>
+
+                <p>Cairo, Egypt</p>
+
+            </div>
+
+            <div class="info-item">
+
+                <span>📧</span>
+
+                <p>ammarsonble016@gmail.com</p>
+
+            </div>
+
+            <div class="info-item">
+
+                <span>☎</span>
+
+                <p>+201116327830</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="form-card">
+
+        <h2>Send Message</h2>
+
+        <form id="contactForm">
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label for="firstName">
+
+                        First Name
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="firstName"
+                        placeholder="first name">
+
+                    <small class="error"></small>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="lastName">
+
+                        Last Name
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="lastName"
+                        placeholder="last name">
+
+                    <small class="error"></small>
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="email">
+
+                    Email Address
+
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="anything@example.com">
+
+                <small class="error"></small>
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="subject">
+
+                    Subject
+
+                </label>
+
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="Project Discussion">
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="message">
+
+                    Message
+
+                </label>
+
+                <textarea
+                    id="message"
+                    placeholder="Write your message..."></textarea>
+
+                <small class="error"></small>
+
+            </div>
+
+            <div class="radio-group">
+
+                <label>
+
+                    <input
+                        type="radio"
+                        name="topic">
+
+                    General
+
+                </label>
+
+                <label>
+
+                    <input
+                        type="radio"
+                        name="topic">
+
+                    Support
+
+                </label>
+
+            </div>
+
+            <label class="checkbox">
+
+                <input
+                    type="checkbox"
+                    id="agree">
+
+                I agree to the Terms & Conditions
+
+            </label>
+            <small class="checkbox-error error"></small>
+
+            <button
+                type="submit">
+
+                Send Message →
+
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<div class="toast">
+
+    ✅ Message sent successfully.
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+
+</html>
